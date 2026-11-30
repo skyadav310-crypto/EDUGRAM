@@ -1,0 +1,6 @@
+{
+  "name": "StudyGram",
+  "description": "A modern, social-first educational platform combining visual learning cards, interactive quizzes, annotated diagrams, and study boards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">StudyGram</string>
+    <string name="nav_home">Feed</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_boards">Boards</string>
+    <string name="nav_profile">Profile</string>
+    <string name="focus_mode">Focus Mode</string>
+    <string name="focus_mode_active">Focus On</string>
+    <string name="search_hint">Search topics, tags, or creators…</string>
+    <string name="daily_quiz_stories">Daily Quiz Stories</string>
+    <string name="save_to_board">Save to Study Board</string>
+    <string name="qa_title">Q&amp;A Thread</string>
+    <string name="best_answer_badge">Best Answer</string>
+</resources>
